@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 491"
+  short_description: "绒边油画棒：把照片主体和物件收成豆眼弧线的圆润油画棒大形，半掩在斜块后破框探出"
+  default_prompt: "Use $xxd-panel-491 to turn my photo into Fuzzy-Edge Oil Pastel artwork."

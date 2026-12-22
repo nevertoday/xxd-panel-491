@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 491｜Fuzzy-Edge Oil Pastel: keeps the photo above and redraws its subjects and objects as a Korean whimsical oil-pastel illustration on pale warm white. Rounded naive forms with dot-eye and arc personification peek past a centred frame-in-frame behind a tilted foreground slab. Outlineless flat fills with dry-rubbed fuzzy edges drop realistic shading; vivid high-key photo hues with bold complementary contrast sit in asymmetric balance with even margins and empty blanks. Along the slab's slant sits a pale underlined oil-pastel title naming an object, action or place, any language; Chinese, when used, in simplified characters, no platitudes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-491 or asks for a fuzzy-edge oil-pastel illustration, dot-eyed pastel art or a whimsical picture-book poster from a photo.",
+  "short_description": "绒边油画棒：把照片主体和物件收成豆眼弧线的圆润油画棒大形，半掩在斜块后破框探出",
+  "zh-CN": {
+    "name": "绒边油画棒",
+    "tagline": "把照片主体和物件收成豆眼弧线的绒边油画棒大形，半掩在斜块后破框探出。",
+    "look": "上半留着原照片的真实摄影风貌，照片里的主体、物件和现场都保持拍摄时的样子。下半换成浅暖白底上的韩系童趣油画棒插画，把照片主体和物件收成圆润稚拙的大形，点上豆眼和弧线来拟人；用无轮廓平涂和干擦绒边，去掉写实光影，让色块顺着微微发绒的边界直接切分叠压，色相跟着照片走，锁定高调、高纯、鲜亮的配色，由浅底托起对比强烈的互补色，整体洁净通透、明朗雀跃又带甜润。构图立在中轴框中框的骨架上，前景一块斜块半掩住画面，圆润大形从后面破框探出，重心偏在一侧，对侧逸出小形配重成非对称均衡；下半的图文与留白大致相当，四周留着清楚匀齐的页边，画和字都不碰边，空白处不添装饰。斜块上方顺势嵌着一句短心声标题，取自照片里的具体物件、动作或地点，用同一支油画棒以浅色手绘并加上下划线，语气跟着照片的情绪走；文字不限语种，用到中文时写简体，不写感悟，整张带着纯真欢快的波普绘本味道。",
+    "traits": [
+      "浅暖白底油画棒",
+      "无轮廓平涂与干擦绒边",
+      "豆眼弧线拟人大形",
+      "前景斜块半掩与破框",
+      "高调鲜亮互补色",
+      "斜块上手绘下划线标题"
+    ],
+    "good": [
+      "主体清楚、颜色鲜亮的日常物件和食物：彩色棒棒糖、花纹椅子、粉色自行车、小花篮",
+      "姿态俏皮、容易做成圆润大形的动物和人物：吐舌头的小狗、小兔子、捧着郁金香的人",
+      "配色明快、形态好认的植物与小建筑：向日葵田、棕榈树和橙色房子、开满花的窗台",
+      "色彩对比鲜明、光线明亮的开阔场景：蓝天下的花海、彩墙前的单车、晴天的海边小屋"
+    ],
+    "poor": [
+      "细节繁密、元件又多又碎、收不成圆润大形的画面：精密机械、密密麻麻的人群、复杂街景",
+      "想保住写实光影、深沉暗调或严肃氛围的照片，下半会转成高调鲜亮、带豆眼弧线的童趣拟人画",
+      "想要清晰黑色描边、硬边矢量平涂，或希望把整张画满、不留页边距和空白的需求",
+      "想在空白处加装饰小图标、让标题写成抒情感悟，或用到中文时希望写成繁体的需求"
+    ]
+  },
+  "en": {
+    "name": "Fuzzy-Edge Oil Pastel",
+    "tagline": "Turns subjects into dot-eyed, fuzzy-edged oil-pastel shapes peeking over a tilted slab and past a frame.",
+    "look": "The upper half keeps the photograph as it was taken, so the subjects, objects and scene stay in their real photographic look. The lower half becomes a Korean whimsical oil-pastel illustration on a pale warm-white ground, distilling subjects and objects into chunky, naive rounded forms personified with simple dot eyes and curved arcs; outlineless flat fills and dry-rubbed fuzzy edges replace realistic light and shadow so colour blocks cut and overlap directly along velvety borders, taking their hues from the photo in a high-key, high-chroma vivid register where the pale ground lifts bold complementary contrast, clean, translucent, bright, buoyant and sweet. Built on a centred frame-in-frame skeleton, a tilted foreground slab half-shields the rounded forms as they peek past the frame, with visual weight shifted to one side and small spilling forms counterbalancing the other in asymmetric balance; imagery and negative space stay roughly equal across the lower half, with clear, even margins on all sides, nothing touching the edges and nothing added to empty areas. Along the upper slant of the foreground slab sits a short heartfelt title taken from a concrete object, action or place in the photo, hand-drawn in pale underlined strokes with the same oil pastel to match the photo's mood, in any language, in simplified characters when Chinese is used and with no platitudes, giving a guileless, joyful pop picture-book look.",
+    "traits": [
+      "Pale warm-white oil pastel",
+      "Outlineless fills, dry-rubbed fuzzy edges",
+      "Dot-eye and arc personified forms",
+      "Tilted foreground slab and frame peek",
+      "High-key vivid complementary colours",
+      "Pale underlined oil-pastel title"
+    ],
+    "good": [
+      "Bright everyday objects and treats with clear shapes: colourful lollipops, patterned chairs, a pink bike, a wicker basket",
+      "Playful animals and people easy to turn into chunky rounded forms: a fluffy dog with its tongue out, a white bunny, someone holding tulips",
+      "Cheerful plants and simple buildings with clean colours: a sunflower field, an orange house by a palm tree, a flower-filled window",
+      "Sunlit, clear-contrast scenes with a light mood: blooms under a blue sky, a bicycle against a painted wall, colourful beach huts"
+    ],
+    "poor": [
+      "Dense, intricate scenes that cannot be simplified into chunky rounded forms: fine machinery, thick crowds, tangled streetscapes",
+      "Requests to keep realistic lighting, dark moody tones or a serious feel, since the lower half becomes high-key whimsical dot-eyed figures",
+      "Requests for crisp dark outlines, hard-edge vector fills, or artwork filling edge to edge with no page margins",
+      "Requests for decorations in empty areas, sentimental platitudes as captions, or traditional Chinese characters"
+    ]
+  },
+  "ja": {
+    "name": "かすれ縁のオイルパステル",
+    "tagline": "主体を豆粒目のかすれ縁オイルパステル画にし、斜めの面の奥から枠外へのぞかせます。",
+    "look": "上半分は撮られたままの自然な写真で、写っている主体や物、光と現場がそのまま残ります。下半分は淡く温かな白地に描く韓国風の童心あふれるオイルパステル挿絵になり、写真の主体と物を丸く素朴な大きな形にまとめて豆粒の目と弧の線で擬人化し、輪郭線のない平塗りと乾いたこすれの柔らかな毛羽立ちの縁で写実的な陰影を省いて、微細な毛羽の境目で色面を直接切り分けて重ね、色相は写真に合わせながら明るく純度の高い鮮やかな調子に保ち、淡い地がコントラストの強い補色を引き立てて澄んで弾む甘やかな印象に整えます。中央の枠の中にさらに枠を置く骨格へ、手前の斜めの面で半分ほど隠しつつ枠の外へのぞくように組み直し、重心を片側に寄せて反対側へこぼれる小さな形で非対称に釣り合わせ、下半分の絵と文字は余白とほぼ同じ分量に抑え、周囲に揃った余白を取って端には触れず、空白に飾りは足しません。手前の斜めの面の上縁に沿わせて、写真に写る具体的な物や動作、場所から取った短い心の声の題を同じオイルパステルの淡い手描きと下線で写真の気分に合わせて添え、言語は自由で、中国語を使うときは簡体字とし、感想めいた言葉は入れず、無邪気で明るいポップ絵本の味わいに仕上げます。",
+    "traits": [
+      "淡い暖白地のオイルパステル",
+      "輪郭なしの平塗りとかすれ縁",
+      "豆粒目と弧の擬人化フォルム",
+      "手前の斜め面と枠外へのぞく構図",
+      "明るく鮮やかな補色コントラスト",
+      "斜め面上の淡い手描き下線タイトル"
+    ],
+    "good": [
+      "色が鮮やかで形の分かりやすい日用品やお菓子：カラフルな棒付きキャンディ、柄のある椅子、ピンクの自転車、かご",
+      "丸く素朴な形へ擬人化しやすい動物や人物：舌を出した犬、かごの中の白うさぎ、チューリップを抱える人",
+      "配色が明るく形を読み取りやすい植物や簡潔な建物：ひまわり畑、ヤシの木とオレンジの家、花のある窓辺",
+      "光が明るく軽やかな空気のある日常風景：青空の下の花畑、彩りのある壁と自転車、晴れた海辺の小屋"
+    ],
+    "poor": [
+      "細かすぎる部品や要素が密集し、丸い大きな形にまとめにくい場面：精密機械、人混み、入り組んだ街並み",
+      "写実的な陰影や暗く落ち着いた空気、まじめな重厚さを残したい場合（下半分は明るく無邪気な擬人化画になります）",
+      "くっきりした黒い輪郭線、硬い縁のベクター塗り、余白なしで端まで描き切る仕上がりを求める場合",
+      "空白に小さな飾りを散らしたい、感想めいた文章を入れたい、中国語を繁体字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "보송한 오일파스텔",
+    "tagline": "사진 속 주체를 콩눈과 호선이 담긴 보송한 오일파스텔 형태로 줄여, 사선 면 뒤에서 틀 밖으로 고개를 내밀게 합니다.",
+    "look": "위쪽은 찍힌 그대로의 자연스러운 사진이라서, 화면 속 주체와 물건, 빛과 현장이 원래 모습대로 남습니다. 아래쪽은 옅고 따뜻한 흰 바탕 위의 한국식 동심 오일파스텔 일러스트로 바뀌며, 사진의 주체와 물건을 둥글고 순박한 큰 형태로 추려 콩눈과 호선으로 의인화하고, 윤곽선 없는 평칠과 마른 문지름의 보송한 가장자리로 사실적인 명암을 덜어 내어 보드라운 경계끼리 곧장 맞물려 겹치게 하며, 색상은 사진을 따르되 밝고 채도 높은 선명한 톤을 유지해 옅은 바탕이 강한 보색 대비를 받쳐 주어 맑고 산뜻하며 경쾌하고 달콤한 느낌을 냅니다. 가운데 틀 안의 틀 뼈대 위로 앞쪽 사선 면이 형태를 반쯤 가리고 그 뒤에서 틀 밖으로 고개를 내밀도록 다시 짜며, 무게중심을 한쪽으로 기울이고 반대편으로 살짝 빠져나온 작은 형태로 비대칭 균형을 맞추며, 아래쪽의 그림과 글자는 빈칸과 비슷하게 두고 둘레에 고른 여백을 남겨 가장자리에 닿지 않게 하고 빈자리에는 장식을 더하지 않습니다. 앞쪽 사선 면의 위 경사를 따라 사진 속 구체적인 물건이나 동작, 장소에서 따온 짧은 속마음 제목을 같은 오일파스텔의 옅은 손글씨와 밑줄로 사진의 분위기에 맞춰 얹으며, 언어는 가리지 않고 중국어를 쓸 때는 간체자를 쓰며 감상 문구는 넣지 않아 순수하고 즐거운 팝 그림책 같은 인상을 완성합니다.",
+    "traits": [
+      "옅은 따뜻한 흰 바탕의 오일파스텔",
+      "윤곽선 없는 평칠과 보송한 가장자리",
+      "콩눈과 호선으로 의인화한 둥근 형태",
+      "앞쪽 사선 면과 틀 밖으로 내민 구도",
+      "밝고 선명한 보색 대비",
+      "사선 위의 옅은 손글씨 밑줄 제목"
+    ],
+    "good": [
+      "색이 선명하고 형태가 둥글게 정리되는 일상 물건과 간식: 알록달록한 막대사탕, 무늬 의자, 분홍 자전거, 바구니",
+      "표정이나 자세가 경쾌해 의인화하기 좋은 동물과 사람: 혀를 내민 강아지, 바구니 속 흰 토끼, 꽃다발을 든 사람",
+      "배색이 밝고 모양이 또렷한 식물과 단순한 건물: 해바라기 밭, 야자수 옆 주황색 집, 꽃이 놓인 창가",
+      "빛이 환하고 대비가 뚜렷한 가벼운 일상 장면: 파란 하늘 아래 꽃밭, 색 벽 앞 자전거, 맑은 날의 바닷가 집"
+    ],
+    "poor": [
+      "세부 부품이나 요소가 촘촘히 얽혀 둥근 큰 형태로 줄이기 어려운 사진: 정밀 기계, 빼곡한 인파, 복잡한 거리",
+      "사실적인 빛과 그림자, 어둡고 무거운 분위기나 진지한 인상을 살리고 싶은 경우(아래쪽은 밝고 순진한 의인화 그림이 됩니다)",
+      "또렷한 검은 윤곽선, 경계가 날카로운 벡터 평칠, 여백 없이 가장자리까지 꽉 채운 구성을 원하는 경우",
+      "빈칸에 작은 장식을 넣거나, 감상적인 문구를 쓰거나, 중국어를 번체자로 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "باستيل زيتي بحواف مخملية",
+    "tagline": "يحوّل عناصر الصورة إلى أشكال باستيل زيتي مستديرة بحواف مخملية وعيون نقطية تطلّ من خلف كتلة مائلة وخارج الإطار.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية الحقيقية كما التُقطت، بما فيها من موضوع وأشياء وضوء ومشهد من دون تغيير. يصير النصف السفلي رسماً كورياً مرحاً بالباستيل الزيتي على أرضية بيضاء دافئة فاتحة، يستخلص الموضوع والأشياء في أشكال كبيرة مستديرة وبسيطة تُشخَّص بعيون نقطية وأقواس صغيرة، مع تلوين مسطّح بلا خطوط محيطة وحواف مخملية بفرك جاف تلغي الضوء والظل الواقعيين فتتقاطع الكتل اللونية وتتراكب مباشرة على حدود ناعمة الوبر؛ وتتبع الألوان الصورة في سلم مضيء وعالي التشبع وزاهٍ ترفع فيه الأرضية الفاتحة تبايناً قوياً للألوان المتكاملة، فتبدو اللوحة نظيفة شفافة مشرقة ومبهجة وحلوة. يقوم التكوين على هيكل إطار داخل إطار في المحور الأوسط، مع كتلة أمامية مائلة تحجب الأشكال جزئياً وهي تطلّ خارج الإطار، فيميل الثقل إلى جانب وتقابله أشكال صغيرة متسلّلة في الجانب الآخر لتوازن غير متماثل؛ ويتقارب حجم الرسم والكتابة مع الفراغ في النصف السفلي، مع هوامش واضحة ومتساوية من جميع الجهات لا يلامسها شيء، ومن دون إضافة أي زخارف في المساحات الفارغة. وعلى الميل العلوي للكتلة الأمامية يستقر عنوان قصير نابع من القلب مأخوذ من شيء أو حركة أو مكان محدد في الصورة، مرسوم يدوياً بضربات فاتحة وتحته خط بالباستيل الزيتي نفسه وبما يوافق مزاج الصورة، بأي لغة، وبالأحرف الصينية المبسطة عند استعمال الصينية ومن دون عبارات إنشائية، ليمنح طابع كتاب مصور بوب بريء ومفعم بالبهجة.",
+    "traits": [
+      "باستيل زيتي على أبيض دافئ فاتح",
+      "تلوين مسطّح بلا محيط وحواف مخملية",
+      "أشكال مستديرة بعيون نقطية وأقواس",
+      "كتلة أمامية مائلة وإطلالة خارج الإطار",
+      "تباين ألوان متكاملة مشرق وعالي التشبع",
+      "عنوان فاتح مرسوم باليد وتحته خط"
+    ],
+    "good": [
+      "أشياء يومية وحلويات زاهية واضحة الشكل: مصاصات ملونة، كراسٍ منقوشة، دراجة وردية، سلة خوص",
+      "حيوانات وأشخاص بحركة لطيفة يسهل تحويلهم إلى أشكال مستديرة: كلب يخرج لسانه، أرنب أبيض في سلة، شخص يحمل التوليب",
+      "نباتات ومبانٍ بسيطة بألوان صافية ومبهجة: حقل دوّار شمس، بيت برتقالي بجانب نخلة، نافذة مليئة بالزهور",
+      "مشاهد مضيئة واضحة التباين وبمزاج خفيف: أزهار تحت سماء زرقاء، دراجة أمام جدار ملون، أكواخ شاطئ مشمسة"
+    ],
+    "poor": [
+      "مشاهد كثيفة ومزدحمة بتفاصيل دقيقة لا تُختزل إلى أشكال مستديرة كبيرة: آلات معقدة، حشود كثيفة، شوارع متشابكة",
+      "طلب الإبقاء على الإضاءة الواقعية أو الألوان الداكنة أو المزاج الجاد، فالنصف السفلي يصير أشكالاً مشرقة بعيون نقطية",
+      "طلب خطوط محيطية داكنة واضحة، أو تلوين متجهي حاد الحافة، أو ملء اللوحة حتى الحواف بلا هوامش",
+      "طلب زخارف في الفراغات، أو عبارات إنشائية وعظية في العنوان، أو صينية بالأحرف التقليدية"
+    ]
+  }
+}
